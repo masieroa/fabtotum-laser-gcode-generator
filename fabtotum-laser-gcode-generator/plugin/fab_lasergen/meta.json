@@ -1,0 +1,21 @@
+{
+    "name": "Laser G-code Generator",
+    "description": "Image/text to laser G-code (M61/M62) for the FABtotum Laser Head, saved to projects as laser jobs. Works without the discontinued CAM Toolbox. / Da immagini e testi a G-code laser, salvato nei progetti come lavoro laser, senza CAM Toolbox.",
+    "version": "1.1.0",
+    "plugin_slug": "fab_lasergen",
+    "author": "Alessandro Masiero",
+    "author_uri": "https://github.com/masieroa",
+    "plugin_uri": "https://github.com/masieroa/fabtotum-laser-gcode-generator",
+    "icon": "icon-communication-143",
+    "hooks": [],
+    "required_bundles": [],
+    "filetypes": [],
+    "menu": {
+        "/make/lasergen": {
+            "title": "Laser G-code generator",
+            "icon": "icon-communication-143",
+            "url": "plugin/fab_lasergen",
+            "pos": 41
+        }
+    }
+}

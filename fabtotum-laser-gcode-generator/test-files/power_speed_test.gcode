@@ -1,0 +1,91 @@
+; FABtotum Laser Head - power/speed test / test potenza e velocita
+; Top row (Y=24): 4 stationary dots at S255 for 0.2 / 0.5 / 1 / 2 s (left to right)
+; Grid: columns S255 / S180 / S100 (left to right), rows 300 / 600 / 1000 / 1500 mm/min (bottom to top)
+; Riga in alto: 4 punti da fermo. Griglia: colonne potenza, righe velocita (dal basso)
+; https://github.com/masieroa/fabtotum-laser-gcode-generator
+G90
+G21
+M62
+; F300 S255
+G0 X0 Y0 F10000
+M61 S255
+G1 X12 F300
+M62
+; F300 S180
+G0 X17 Y0 F10000
+M61 S180
+G1 X29 F300
+M62
+; F300 S100
+G0 X34 Y0 F10000
+M61 S100
+G1 X46 F300
+M62
+; F600 S255
+G0 X0 Y5 F10000
+M61 S255
+G1 X12 F600
+M62
+; F600 S180
+G0 X17 Y5 F10000
+M61 S180
+G1 X29 F600
+M62
+; F600 S100
+G0 X34 Y5 F10000
+M61 S100
+G1 X46 F600
+M62
+; F1000 S255
+G0 X0 Y10 F10000
+M61 S255
+G1 X12 F1000
+M62
+; F1000 S180
+G0 X17 Y10 F10000
+M61 S180
+G1 X29 F1000
+M62
+; F1000 S100
+G0 X34 Y10 F10000
+M61 S100
+G1 X46 F1000
+M62
+; F1500 S255
+G0 X0 Y15 F10000
+M61 S255
+G1 X12 F1500
+M62
+; F1500 S180
+G0 X17 Y15 F10000
+M61 S180
+G1 X29 F1500
+M62
+; F1500 S100
+G0 X34 Y15 F10000
+M61 S100
+G1 X46 F1500
+M62
+; dot 200 ms
+G0 X0 Y24 F10000
+M61 S255
+G4 P200
+M62
+; dot 500 ms
+G0 X6 Y24 F10000
+M61 S255
+G4 P500
+M62
+; dot 1000 ms
+G0 X12 Y24 F10000
+M61 S255
+G4 P1000
+M62
+; dot 2000 ms
+G0 X18 Y24 F10000
+M61 S255
+G4 P2000
+M62
+G0 X0 Y0 F10000
+M62
+; end
